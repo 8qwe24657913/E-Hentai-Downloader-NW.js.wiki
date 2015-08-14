@@ -1,7 +1,10 @@
 All of these information is tested by myself, so they may not correct.
 
 - You have **5000** points every day if you logged in to E-Hentai (may be?)
-  > Maybe different types of user -- like Bronze Star User, Silver Star User, Gold Star User and so on -- may have different image limits (I'm not sure).
+  > Maybe different types of user -- like Bronze Star User, Silver Star User, Gold Star User and so on -- may have different image limits (I'm not sure). Notice that your image limits usage is calculated by your IP, if you are using a public IP, the usage is all the E-Hentai users' usage who are using the same IP with you. 
+
+- All the E-Hentai sites are using the same image limits system
+  > E-Hentai, Lofi@E-Hentai and ExHentai are using the same image limits system, so the usage of image limits is all of these sites. 
 
 - Reach image viewing page (get image URL) will cost **1** point
   > When reaching image viewing page (URL looks like this: g.e-hentai.org/s/[Image ID]/[Gallery ID]-[Page Number]), you will spend 1 point of image limits. Whether the browser fetch the resized image successfully or not, or how many times you fetch the resized image won't effect your image limits.
