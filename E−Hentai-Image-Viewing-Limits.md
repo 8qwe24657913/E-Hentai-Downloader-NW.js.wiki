@@ -1,7 +1,9 @@
+中文版：https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92Hentai-Image-Viewing-Limits-(Chinese)
+
 All these information is tested by myself, so they may not correct.
 
 - You have **5000** points every day if you logged in to E-Hentai (typically, vary based on server load)
-  > Maybe different types of user -- like Bronze Star User, Silver Star User, Gold Star User and so on -- have different image limits (I'm not sure). Notice that your image limits usage is calculated by your IP, if you are using a public IP, the usage is from all the E-Hentai users who use the same IP with you. 
+  > Notice that your image limits usage is calculated by your IP, if you are using a public IP, the usage is from all the E-Hentai users who use the same IP with you. 
 
 - All the E-Hentai sites use the same image limits system
   > E-Hentai, Lofi@E-Hentai and ExHentai use the same image limits system, so the usage of image limits is all of these sites. 
