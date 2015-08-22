@@ -18,7 +18,7 @@ English Version: https://github.com/ccloli/E-Hentai-Downloader/wiki/E%E2%88%92He
 > 无论浏览器是否成功下载用于浏览的压缩图片，或者无论这张图片被访问多少次，都不会对你的限额造成任何影响。
 
 - 下载原始图片消耗 **5** 点限额
-> 当访问原始图片的 302 跳转页（URL 类似于 g.e-hentai.org/fullimg.php?gid=[GID]&page=[页码]&key=[奇怪的加密字符串]，这个链接就是浏览页下方的“Download original [X] x [Y] [文件大小] source”这串文字的链接）将消耗 5 点限额。但是只有访问这个跳转页会消耗限额，这意味着，访问最终的图片地址（URL 类似于 [服务器 IP]/ehg/image.php?[一些奇怪的 GET 参数]）将不会消耗限额。所以在 E-Hentai Downloader 1.12 中，当原始图片下载失败后，脚本将访问最终的图片地址进行下载（在旧版本中，脚本将访问之前的跳转页）
+> 当访问原始图片的 302 跳转页（URL 类似于 g.e-hentai.org/fullimg.php?gid=[GID]&page=[页码]&key=[奇怪的加密字符串]，这个链接就是浏览页下方的“Download original [X] x [Y] [文件大小] source”这串文字的链接）将消耗 5 点限额。但是只有访问这个跳转页会消耗限额，这意味着，访问最终的图片地址（URL 类似于 [服务器 IP]/ehg/image.php?[一些奇怪的 GET 参数]）将不会消耗限额。所以在 E-Hentai Downloader --1.12-- 1.14 中（由于逻辑错误而最终在 1.14 实现），当原始图片下载失败后，脚本将访问最终的图片地址进行下载（在旧版本中，脚本将访问之前的跳转页）
 
 - 限额的已使用量每分钟减少 **3** 点
 
