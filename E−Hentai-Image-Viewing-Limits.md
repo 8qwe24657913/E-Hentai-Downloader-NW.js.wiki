@@ -18,7 +18,7 @@ All these information is tested by myself, so they may not correct.
   > Whether the browser fetches the image successfully or not, or how many times you fetch the image won't affect your image limits.
 
 - Downloading original image will cost **5** points
-  > When reaching original image 302 redirect page (URL looks like this: g.e-hentai.org/fullimg.php?gid=[GID]&page=[Page Number]&key=[Key], this is the link of "Download original [X] x [Y] [File Size] source"), you will spend 5 points of image limits. But only reaching this redirect page may cost your points. That means, reaching original image URL (URL looks like this: [Host IP]/ehg/image.php?[Some GET Parameters]) won't cost your points. So in E-Hentai Downloader --1.12-- 1.14 (because of some logical bug), script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
+  > When reaching original image 302 redirect page (URL looks like this: g.e-hentai.org/fullimg.php?gid=[GID]&page=[Page Number]&key=[Key], this is the link of "Download original [X] x [Y] [File Size] source"), you will spend 5 points of image limits. But only reaching this redirect page may cost your points. That means, reaching original image URL (URL looks like this: [Host IP]/ehg/image.php?[Some GET Parameters]) won't cost your points. So in E-Hentai Downloader ~~1.12~~ 1.14 (because of some logical bug), script will fetch image's final URL when failed fetching original image (In old version, script will reach redirect page to retry).
 
 - Regenerates at a rate of **3** points per minute (vary based on server load)
 
