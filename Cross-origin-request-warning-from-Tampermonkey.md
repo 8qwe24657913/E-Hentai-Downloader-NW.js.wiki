@@ -14,6 +14,6 @@ In Tampermonkey Beta (as for me, it's 4.0.5008), detecting `@connect-src` is ena
 
 If you see the warning, close all download pages and choose "**Allow**" in all warning tabs immediately. Then right click "Tampermonkey" icon beside address bar, and choose "Options...". On Tampermonkey options page, switch to "**Setting**" tab, and set "**Config mode**" to "**Advanced**" on General setting. Then scroll to Security setting, and set "**@connect-src mode**" to "**Off**".
 
-![Tampermonkey setting example](https://cloud.githubusercontent.com/assets/8115912/12419965/50dcd5bc-bef4-11e5-9a9a-00556eb7f82f.png)
+![Tampermonkey setting example](https://cloud.githubusercontent.com/assets/8115912/12420199/29af5382-bef6-11e5-8ddd-261672abb92f.png)
 
 If you choose "Deny", turn off the tab or doesn't choose your answer, script will not allowed to download images temporary of permanently. You can try the steps to turn off _@connect-src mode_, but if it still not working, or the script was gone, delete the script and reinstall it. And if it still not working, backup all scripts and reset your Tampermonkey if required. 
