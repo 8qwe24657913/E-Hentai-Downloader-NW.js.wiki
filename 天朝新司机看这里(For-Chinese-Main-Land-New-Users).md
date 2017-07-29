@@ -1,6 +1,6 @@
 # XP用户请注意，当前nw.js版本不支持windows XP
 ### XP系统已被淘汰，请升级操作系统
-若非要使用，可使用nw.js v0.12.3 [度盘](http://pan.baidu.com/s/1dEoDQKD#4k7s)（密码: 4k7s）与[master分支下的package.nw](https://github.com/8qwe24657913/E-Hentai-Downloader-NW.js/raw/v0.13%2B/package.nw)，出现问题概不负责
+若非要使用，可使用nw.js v0.12.3 [度盘](http://pan.baidu.com/s/1dEoDQKD#4k7s)（密码: 4k7s）与[master分支下的package.nw](https://github.com/8qwe24657913/E-Hentai-Downloader-NW.js/raw/master/package.nw)，出现问题概不负责
 
 # 关于下载
 ### 首先下载nw.js并解压
