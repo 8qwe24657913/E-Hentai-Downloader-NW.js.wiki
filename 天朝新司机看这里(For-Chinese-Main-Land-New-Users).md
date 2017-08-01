@@ -11,9 +11,9 @@
 
     - 提供的度盘下载为SDK版本，因为SDK版本有Devtools，方便用户截图报告错误，没有这个需求的话官网的normal版本一样可以用
 
-2. 然后下载[这个repo](https://github.com/8qwe24657913/E-Hentai-Downloader-NW.js/archive/v0.13+.zip)
+2. 然后下载[这个repo](https://github.com/8qwe24657913/E-Hentai-Downloader-NW.js/archive/v0.13+.zip)并解压
 
-3. 把**解压后的**`package.nw`**文件夹**放在与`nw.exe`同目录下，打开`nw.exe`即可运行
+3. 把repo中的`package.nw`文件夹放在与`nw.exe`同目录下，打开`nw.exe`即可运行
 
 4. 什么你是Linux/Mac用户？这点事都不会自己查，基本也就告别自行车了
 
