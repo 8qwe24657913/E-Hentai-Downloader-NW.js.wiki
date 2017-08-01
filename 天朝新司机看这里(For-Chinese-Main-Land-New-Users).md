@@ -11,12 +11,10 @@
 
     - 提供的度盘下载为SDK版本，因为SDK版本有Devtools，方便用户截图报告错误，没有这个需求的话官网的normal版本一样可以用
 
-2. 然后下载[package.nw](https://github.com/8qwe24657913/E-Hentai-Downloader-NW.js/raw/v0.13%2B/package.nw)
+2. 然后下载[这个repo](https://github.com/8qwe24657913/E-Hentai-Downloader-NW.js/archive/v0.13+.zip)
 
-3. 把**解压后的**`package.nw`**文件夹**放在与exe同目录下，打开exe即可运行
-> **注意:** 和[这个issue](https://github.com/8qwe24657913/E-Hentai-Downloader-NW.js/issues/1)里说的一样
-> * 如果你只把`package.nw`这个**文件**放进去, 图片会被下载到你的临时文件夹里
-> * 如果你把它解压(你可以把它改名为package.nw.zip)到一个名为`package.nw`的**文件夹**里, 图片会被保存到这个叫`package.nw`的文件夹里
+3. 把**解压后的**`package.nw`**文件夹**放在与`nw.exe`同目录下，打开`nw.exe`即可运行
+
 4. 什么你是Linux/Mac用户？这点事都不会自己查，基本也就告别自行车了
 
     停停停大爷别打我>_< Linux和nw.js二进制文件放一起，Mac放在nwjs.app/Contents/Resources/下
