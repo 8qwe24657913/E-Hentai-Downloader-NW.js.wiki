@@ -21,8 +21,9 @@
 
 
 # 关于墙
-- 把url里的g.换成r.有惊喜
-- ehd-nw会使用系统代理，包括PAC，但HTTPS/SOCKS代理暂未支持
+- 若不勾选`Assign Proxy`，`ehd-nw`会使用系统代理
+- 若勾选，可在出现的文本框中指定代理（格式见[proxy-agent](https://github.com/TooTallNate/node-proxy-agent)）
+- 若勾选但文本框留空，则不使用任何代理
 - 最近风声紧，梯子且用且珍惜
 
 
